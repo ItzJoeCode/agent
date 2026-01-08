@@ -1,0 +1,43 @@
+{
+  "id": "1767820322856",
+  "status": "completed",
+  "createdAt": "2026-01-07T21:12:02.856Z",
+  "updatedAt": "2026-01-07T21:12:03.097Z",
+  "payload": {
+    "project_name": "KillApp"
+  },
+  "result": {
+    "scaffold": {
+      "status": "success",
+      "repo_path": "agent_output\\killapp",
+      "artifacts": [
+        "agent_output\\killapp\\package.json",
+        "agent_output\\killapp\\tsconfig.json",
+        "agent_output\\killapp\\next.config.js",
+        "agent_output\\killapp\\pages\\_app.tsx",
+        "agent_output\\killapp\\pages\\index.tsx",
+        "agent_output\\killapp\\styles\\globals.css",
+        "agent_output\\killapp\\tailwind.config.js",
+        "agent_output\\killapp\\postcss.config.js",
+        "agent_output\\killapp\\.gitignore"
+      ],
+      "tree_hash": "6b2471c56c41a4f75c1bc0d04319c9e0f412cc0aac4fb71ecf4cc23ab59218c9",
+      "logs": []
+    },
+    "filegen": {
+      "ok": true,
+      "written": 2
+    },
+    "verify": {
+      "ok": true,
+      "logs": [
+        {
+          "step": "verify",
+          "stdout": "",
+          "stderr": "skipped (node_modules missing)",
+          "code": null
+        }
+      ]
+    }
+  }
+}

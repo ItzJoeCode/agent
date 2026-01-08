@@ -1,0 +1,5 @@
+Job 1767821348268 - status=failed created=2026-01-07T21:29:08.268Z updated=2026-01-07T21:29:08.370Z
+Payload: {"project_name":"DupApp","description":"first"}
+Result: {
+  "error": "project already exists"
+}

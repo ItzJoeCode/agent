@@ -1,0 +1,13 @@
+{
+  "id": "1767820299658",
+  "status": "failed",
+  "createdAt": "2026-01-07T21:11:39.658Z",
+  "updatedAt": "2026-01-07T21:11:40.039Z",
+  "payload": {
+    "project_name": "DupApp",
+    "description": "first"
+  },
+  "result": {
+    "error": "project already exists"
+  }
+}

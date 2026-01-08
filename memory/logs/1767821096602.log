@@ -1,0 +1,21 @@
+Job 1767821096602 - status=completed created=2026-01-07T21:24:56.602Z updated=2026-01-07T21:24:56.775Z
+Payload: {"project_name":"LoadA","description":"load test","pages":["Home"]}
+
+[2026-01-07T21:24:56.619Z] scaffold -> ok
+[]
+
+[2026-01-07T21:24:56.744Z] filegen -> ok
+{
+  "ok": true,
+  "written": 3
+}
+
+[2026-01-07T21:24:56.761Z] verify -> ok
+[
+  {
+    "step": "verify",
+    "stdout": "",
+    "stderr": "skipped (node_modules missing)",
+    "code": null
+  }
+]

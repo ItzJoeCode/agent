@@ -1,0 +1,13 @@
+{
+  "id": "killtest-1767821433620",
+  "status": "failed",
+  "createdAt": "2026-01-07T21:30:33.621Z",
+  "updatedAt": "2026-01-07T21:30:33.704Z",
+  "payload": {
+    "project_name": "KillApp",
+    "run_id": "killtest-1767821433620"
+  },
+  "result": {
+    "error": "project already exists"
+  }
+}

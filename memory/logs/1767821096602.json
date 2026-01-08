@@ -1,0 +1,77 @@
+{
+  "id": "1767821096602",
+  "status": "completed",
+  "createdAt": "2026-01-07T21:24:56.602Z",
+  "updatedAt": "2026-01-07T21:24:56.775Z",
+  "payload": {
+    "project_name": "LoadA",
+    "description": "load test",
+    "pages": [
+      "Home"
+    ]
+  },
+  "logs": [
+    {
+      "ts": "2026-01-07T21:24:56.619Z",
+      "step": "scaffold",
+      "status": "ok",
+      "info": []
+    },
+    {
+      "ts": "2026-01-07T21:24:56.744Z",
+      "step": "filegen",
+      "status": "ok",
+      "info": {
+        "ok": true,
+        "written": 3
+      }
+    },
+    {
+      "ts": "2026-01-07T21:24:56.761Z",
+      "step": "verify",
+      "status": "ok",
+      "info": [
+        {
+          "step": "verify",
+          "stdout": "",
+          "stderr": "skipped (node_modules missing)",
+          "code": null
+        }
+      ]
+    }
+  ],
+  "result": {
+    "scaffold": {
+      "status": "success",
+      "repo_path": "agent_output\\loada",
+      "artifacts": [
+        "agent_output\\loada\\package.json",
+        "agent_output\\loada\\tsconfig.json",
+        "agent_output\\loada\\next.config.js",
+        "agent_output\\loada\\pages\\_app.tsx",
+        "agent_output\\loada\\pages\\index.tsx",
+        "agent_output\\loada\\styles\\globals.css",
+        "agent_output\\loada\\tailwind.config.js",
+        "agent_output\\loada\\postcss.config.js",
+        "agent_output\\loada\\.gitignore"
+      ],
+      "tree_hash": "5ee056603b86abaa5f254933ecc986039003cc7adccad8c5fffd8de923c05969",
+      "logs": []
+    },
+    "filegen": {
+      "ok": true,
+      "written": 3
+    },
+    "verify": {
+      "ok": true,
+      "logs": [
+        {
+          "step": "verify",
+          "stdout": "",
+          "stderr": "skipped (node_modules missing)",
+          "code": null
+        }
+      ]
+    }
+  }
+}

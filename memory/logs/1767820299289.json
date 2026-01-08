@@ -1,0 +1,44 @@
+{
+  "id": "1767820299289",
+  "status": "completed",
+  "createdAt": "2026-01-07T21:11:39.289Z",
+  "updatedAt": "2026-01-07T21:11:39.602Z",
+  "payload": {
+    "project_name": "DupApp",
+    "description": "first"
+  },
+  "result": {
+    "scaffold": {
+      "status": "success",
+      "repo_path": "agent_output\\dupapp",
+      "artifacts": [
+        "agent_output\\dupapp\\package.json",
+        "agent_output\\dupapp\\tsconfig.json",
+        "agent_output\\dupapp\\next.config.js",
+        "agent_output\\dupapp\\pages\\_app.tsx",
+        "agent_output\\dupapp\\pages\\index.tsx",
+        "agent_output\\dupapp\\styles\\globals.css",
+        "agent_output\\dupapp\\tailwind.config.js",
+        "agent_output\\dupapp\\postcss.config.js",
+        "agent_output\\dupapp\\.gitignore"
+      ],
+      "tree_hash": "5e9318574d8170cc87ba9b44c5d9bf7d476442b85985bb04845be782d7e11d43",
+      "logs": []
+    },
+    "filegen": {
+      "ok": true,
+      "written": 2
+    },
+    "verify": {
+      "ok": true,
+      "logs": [
+        {
+          "step": "verify",
+          "stdout": "",
+          "stderr": "skipped (node_modules missing)",
+          "code": null
+        }
+      ]
+    }
+  }
+}
