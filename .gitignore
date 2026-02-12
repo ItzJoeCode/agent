@@ -5,6 +5,7 @@ yarn.lock
 
 # Runtime & State
 memory/
+agent_output/
 dist/
 build/
 
