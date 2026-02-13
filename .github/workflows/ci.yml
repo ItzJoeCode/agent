@@ -2,24 +2,32 @@ name: CI
 
 on:
   push:
-    branches: [ main, master, feat/approval-gates ]
+    branches:
+      - main
+      - master
+      - feat/approval-gates
   pull_request:
-    branches: [ main, master ]
+    branches:
+      - main
+      - master
 
 jobs:
   test:
     runs-on: ubuntu-latest
-    # Note: Using GitHub-hosted ubuntu-latest runner.
-    # Self-hosted runner (PC) is offline/unreliable; use standard CI infrastructure.
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-node@v4
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
         with:
-          node-version: '18'
-          cache: 'npm'
+          node-version: 18
+
       - name: Install dependencies
-        run: npm ci
+        run: npm install
+
       - name: Run unit tests
         run: npm run test
-      - name: Run integration test
+
+      - name: Run integration tests
         run: npm run test:integration
