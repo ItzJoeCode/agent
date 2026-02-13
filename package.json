@@ -10,7 +10,7 @@
   }
   ,"scripts": {
     "test": "ts-node tests/unit/planner.test.ts && ts-node tests/unit/filegen.test.ts",
-    "test:integration": "ts-node tests/integration/end_to_end.test.ts",
+    "test:integration": "ts-node tests/integration/end_to_end.test.ts && ts-node tests/integration/approval.test.ts",
     "print-log": "ts-node scripts/print-log.ts"
   }
 }

@@ -9,17 +9,30 @@ const LOGS_DIR = path.join(DB_DIR, 'logs');
 
 export type JobState = {
   id: string;
-  status: 'pending' | 'running' | 'failed' | 'completed';
+  // queued | running | waiting_approval | failed | completed
+  status: 'queued' | 'running' | 'waiting_approval' | 'failed' | 'completed';
   createdAt: string;
   updatedAt: string;
   payload?: any;
   result?: any;
+  // Structured logs per step
   logs?: Array<{
     ts: string;
     step: string;
     status: string;
     info?: any;
   }>;
+  // Approval gate fields
+  requires_approval?: boolean;
+  approved?: boolean;
+  // Which worker name is the current paused step (e.g. 'filegen')
+  current_step?: string | null;
+  // Index of next step to execute
+  step_index?: number;
+  // Planned steps (serialized); kept so resuming can continue deterministically
+  planned_steps?: any[];
+  // Paused timestamp
+  pausedAt?: string | null;
 };
 
 function ensureDbDir() {
