@@ -25,7 +25,19 @@ export function saveRegistry(map: Record<string, string>) {
 
 export function exists(name: string) {
   const map = loadRegistry();
-  return !!map[name];
+  const p = map[name];
+  if (!p) return false;
+  // If the recorded repo path no longer exists on disk, remove the stale entry
+  try {
+    if (!fs.existsSync(p)) {
+      delete map[name];
+      saveRegistry(map);
+      return false;
+    }
+    return true;
+  } catch (e) {
+    return false;
+  }
 }
 
 export function register(name: string, repoPath: string) {
