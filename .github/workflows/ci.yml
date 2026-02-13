@@ -8,29 +8,9 @@ on:
 
 jobs:
   test:
-    runs-on: self-hosted
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Ensure Node is accessible
-        shell: pwsh
-        run: |
-          # Check if node is in PATH
-          if (-not (Get-Command node -ErrorAction SilentlyContinue)) {
-            Write-Host "Node not in PATH, attempting to locate..."
-            $nodePath = @(
-              "C:\nvm4w\nodejs",
-              "C:\Users\Joe\AppData\Local\nvm\v23.9.0",
-              "C:\Program Files\nodejs"
-            ) | Where-Object { Test-Path $_ } | Select-Object -First 1
-            if ($nodePath) {
-              Write-Host "Found Node at: $nodePath"
-              $env:Path = "$nodePath;$env:Path"
-            } else {
-              Write-Host "WARNING: Could not find Node directory"
-            }
-          }
-          node -v
-          npm -v
       - uses: actions/setup-node@v4
         with:
           node-version: '18'
